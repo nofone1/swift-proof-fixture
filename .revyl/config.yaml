@@ -1,7 +1,7 @@
 project:
     id: 661a6e16-d93a-5d57-a289-419091c391dc
 session:
-    idle_timeout_seconds: 600 # deferral proof 1
+    idle_timeout_seconds: 600 # deferral proof 2
 build:
     framework: ios
     profiles:
